@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Empresa de limpieza en Madrid · Hogares y oficinas · TUservicio</title>
-  <meta name="description" content="Limpieza profesional de pisos, oficinas y fin de obra en Madrid. Precio cerrado al momento, productos ecológicos y reserva por WhatsApp en 1 minuto.">
-  <meta name="theme-color" content="#0ea5a4">
-  <meta property="og:title" content="TUservicio · Limpieza profesional en Madrid">
-  <meta property="og:description" content="Limpieza de pisos, oficinas y fin de obra en Madrid. Calcula tu precio al momento y reserva por WhatsApp.">
+  <title>Limpieza de pisos y oficinas en Madrid desde 15 €/h · TUservicio</title>
+  <meta name="description" content="Limpieza de pisos y oficinas en Madrid con productos incluidos. Calcula tu precio al momento, desde 15 € la hora, y reserva por WhatsApp en un minuto.">
+  <meta name="theme-color" content="#0f766e">
+  <meta property="og:title" content="TUservicio · Limpieza de pisos y oficinas en Madrid">
+  <meta property="og:description" content="Precio por hora cerrado antes de empezar, productos incluidos y reserva por WhatsApp. Desde 15 €/h.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://tuservicioes.com/">
   <meta property="og:site_name" content="TUservicio">
@@ -15,7 +15,7 @@
   <meta property="og:image" content="https://tuservicioes.com/assets/og-tuservicio.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="TUservicio, limpieza profesional en Madrid">
+  <meta property="og:image:alt" content="TUservicio, limpieza de pisos y oficinas en Madrid">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://tuservicioes.com/">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -24,7 +24,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="css/styles.css">
+  <!-- css y js se sirven con caché de un año: sube ?v= al cambiarlos -->
+  <link rel="stylesheet" href="css/styles.css?v=2">
+  <script>try { const t = localStorage.getItem("tema"); if (t) document.documentElement.dataset.tema = t; } catch (e) {}</script>
   <!-- datos:jsonld -->
   <script type="application/ld+json">
 {
@@ -35,7 +37,7 @@
   "url": "https://tuservicioes.com/",
   "logo": "https://tuservicioes.com/assets/logo-512.png",
   "image": "https://tuservicioes.com/assets/og-tuservicio.jpg",
-  "description": "Empresa de limpieza profesional en Madrid: hogares, oficinas, fin de obra y limpiezas a fondo con productos ecológicos.",
+  "description": "Empresa de limpieza de pisos y oficinas en Madrid, con productos incluidos y precio por hora cerrado antes de empezar.",
   "telephone": "+34649671247",
   "email": "infotuservicioes@gmail.com",
   "priceRange": "€€",
@@ -84,78 +86,32 @@
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Limpieza: Hogar",
-          "description": "Mantenimiento semanal o puntual: polvo, suelos, baños, cocina y cristales interiores."
+          "name": "Limpieza de pisos",
+          "description": "Limpieza puntual o periódica de tu casa, con productos y material incluidos.",
+          "areaServed": "Madrid"
         },
         "priceSpecification": {
-          "@type": "PriceSpecification",
-          "minPrice": 59,
-          "priceCurrency": "EUR"
+          "@type": "UnitPriceSpecification",
+          "price": 15,
+          "priceCurrency": "EUR",
+          "unitCode": "HUR",
+          "valueAddedTaxIncluded": true
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Limpieza: Oficinas",
-          "description": "Espacios de trabajo impecables, antes de que llegue tu equipo o cuando se va."
+          "name": "Limpieza de oficinas",
+          "description": "Oficinas y despachos limpios antes de que llegue tu equipo o cuando se va. Con factura.",
+          "areaServed": "Madrid"
         },
         "priceSpecification": {
-          "@type": "PriceSpecification",
-          "minPrice": 69,
-          "priceCurrency": "EUR"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Limpieza: Fin de obra",
-          "description": "Polvo de obra, restos de pintura y silicona. Entrega lista para vivir o alquilar."
-        },
-        "priceSpecification": {
-          "@type": "PriceSpecification",
-          "minPrice": 149,
-          "priceCurrency": "EUR"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Limpieza: A fondo",
-          "description": "Esa limpieza de cambio de estación: electrodomésticos por dentro, zócalos, juntas y rincones."
-        },
-        "priceSpecification": {
-          "@type": "PriceSpecification",
-          "minPrice": 99,
-          "priceCurrency": "EUR"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Limpieza: Cristales",
-          "description": "Ventanas, mamparas y escaparates sin marcas. Con agua desionizada, sin productos agresivos."
-        },
-        "priceSpecification": {
-          "@type": "PriceSpecification",
-          "minPrice": 39,
-          "priceCurrency": "EUR"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Limpieza: Tapicerías",
-          "description": "Sofás, colchones y alfombras con inyección-extracción. Adiós a manchas y ácaros."
-        },
-        "priceSpecification": {
-          "@type": "PriceSpecification",
-          "minPrice": 49,
-          "priceCurrency": "EUR"
+          "@type": "UnitPriceSpecification",
+          "price": 17,
+          "priceCurrency": "EUR",
+          "unitCode": "HUR",
+          "valueAddedTaxIncluded": true
         }
       }
     ]
@@ -169,18 +125,34 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "¿Tengo que estar en casa durante la limpieza?",
+      "name": "¿Qué incluye la limpieza de un piso?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No es necesario. Muchos clientes nos dejan llaves o nos abren a distancia. Todo el equipo está identificado, asegurado y con contrato."
+        "text": "Polvo en todas las superficies, aspirado y fregado de suelos, baños completos, cocina por fuera (encimera, fregadero, frontales y electrodomésticos), hacer camas y vaciar papeleras. Horno o nevera por dentro, plancha y cristales se añaden como extras."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Traéis vuestros productos y material?",
+      "name": "¿Cuántas horas necesito?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí, siempre. Trabajamos con productos ecológicos certificados y aspiradores con filtro HEPA. Si prefieres que usemos los tuyos, dínoslo en las notas."
+        "text": "Como referencia, un piso de 70 a 90 m² son unas 3 horas. La calculadora te propone las horas según el tamaño; si tu casa necesita más o menos, lo ajustamos contigo antes de empezar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Traéis los productos y el material?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí, están incluidos en el precio. Si prefieres que usemos los tuyos, dínoslo en las notas de la reserva."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Tengo que estar en casa durante la limpieza?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No es necesario. Puedes dejarnos las llaves o abrirnos a distancia. Te avisamos por WhatsApp al terminar."
       }
     },
     {
@@ -188,7 +160,7 @@
       "name": "¿Cómo se paga?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Después del servicio, cuando lo hayas revisado: tarjeta, Bizum o transferencia. Para servicios recurrentes, factura mensual."
+        "text": "Después del servicio, cuando lo hayas revisado: tarjeta, Bizum o transferencia. Para servicios periódicos, una factura al mes."
       }
     },
     {
@@ -196,7 +168,7 @@
       "name": "¿Qué pasa si no quedo satisfecho?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Volvemos y lo repasamos sin coste en las siguientes 48 horas. Es nuestra garantía TUservicio."
+        "text": "Volvemos y lo repasamos sin coste en las siguientes 48 horas."
       }
     },
     {
@@ -205,6 +177,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Sí, gratis hasta 24 horas antes desde el mismo WhatsApp de confirmación. Con menos antelación se cobra el 50 %."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hacéis fin de obra, cristales, tapicerías u otros servicios?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Escríbenos por WhatsApp o email contándonos qué necesitas y te preparamos un presupuesto sin compromiso."
       }
     },
     {
@@ -221,20 +201,31 @@
   <!-- /datos:jsonld -->
 </head>
 <body>
-  <div class="progreso" id="progreso" aria-hidden="true"><span></span></div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-casa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M6 10v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-9"/><path d="M10 20v-5h4v5"/></symbol>
+    <symbol id="i-oficina" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 7h1M14 7h1M9 11h1M14 11h1M9 15h1M14 15h1"/><path d="M10 21v-3h4v3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-precio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></symbol>
+    <symbol id="i-producto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h5v4H9z"/><path d="M14 4h3l2 2"/><path d="M8 7h7l1 4v9a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1v-9z"/></symbol>
+    <symbol id="i-pago" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/></symbol>
+    <symbol id="i-repaso" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4h-4"/></symbol>
+    <symbol id="i-calendario" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-mapa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-telefono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></symbol>
+    <symbol id="i-email" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-chispa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l2.2 6.3L20.5 10.5 14.2 12.7 12 19l-2.2-6.3L3.5 10.5 9.8 8.3z"/></symbol>
+    <symbol id="i-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.5 1.9 6.4L4 29l7.9-2a12.3 12.3 0 0 0 4.1.7c6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.3 0-2.6-.3-3.8-.9l-.3-.2-4.4 1.1 1.2-4.2-.2-.3a9.6 9.6 0 0 1-1.6-5.3C6.9 9.6 11 5.6 16 5.6s9.1 4 9.1 9.3-4.1 9.8-9.1 9.8zm5.3-7.2c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></symbol>
+  </svg>
 
-  <!-- Transición mopa entre secciones -->
-  <div class="mopa-transicion" id="mopaTransicion" aria-hidden="true">
-    <div class="mopa-transicion__agua"></div>
-    <svg class="mopa-transicion__mopa" viewBox="0 0 120 220" fill="none">
-      <rect x="55" y="0" width="10" height="150" rx="5" fill="#94a3b8"/>
-      <rect x="20" y="145" width="80" height="22" rx="8" fill="#0f766e"/>
-      <g fill="#5eead4">
-        <rect x="22" y="165" width="8" height="50" rx="4"/><rect x="34" y="165" width="8" height="54" rx="4"/>
-        <rect x="46" y="165" width="8" height="50" rx="4"/><rect x="58" y="165" width="8" height="55" rx="4"/>
-        <rect x="70" y="165" width="8" height="51" rx="4"/><rect x="82" y="165" width="8" height="54" rx="4"/>
-      </g>
-    </svg>
+  <a class="saltar" href="#principal">Saltar al contenido</a>
+
+  <div class="avisos">
+    <div class="contenedor avisos__fila">
+      <span><svg aria-hidden="true"><use href="#i-precio"/></svg>Precio cerrado antes de empezar</span>
+      <span><svg aria-hidden="true"><use href="#i-producto"/></svg>Productos y material incluidos</span>
+      <span><svg aria-hidden="true"><use href="#i-pago"/></svg>Pagas cuando lo hayas revisado</span>
+    </div>
   </div>
 
   <header class="cabecera" id="cabecera">
@@ -246,279 +237,222 @@
       <button class="nav__menu" id="btnMenu" aria-expanded="false" aria-controls="enlaces" aria-label="Abrir menú"><span></span><span></span><span></span></button>
       <ul class="nav__enlaces" id="enlaces">
         <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#presupuesto">Presupuesto</a></li>
-        <li><a href="#prueba">Pruébalo</a></li>
-        <li><a href="#opiniones">Opiniones</a></li>
+        <li><a href="#precios">Precios</a></li>
+        <li><a href="#como-funciona">Cómo funciona</a></li>
+        <li><a href="#zonas">Zonas</a></li>
         <li><a href="#faq">Preguntas</a></li>
-        <li class="nav__cta"><a class="btn btn--primario btn--sm" href="#reservar">Reservar</a></li>
-        <li><button class="tema" id="btnTema" aria-label="Cambiar tema" title="Cambiar tema">🌙</button></li>
+        <li class="nav__tel"><a href="tel:+34649671247"><svg aria-hidden="true"><use href="#i-telefono"/></svg>649 671 247</a></li>
+        <li class="nav__cta"><a class="btn btn--primario btn--sm" href="#calculadora">Reservar</a></li>
+        <li><button class="tema" id="btnTema" type="button" aria-label="Cambiar a tema oscuro" title="Cambiar tema"><svg aria-hidden="true"><use href="#i-luna"/></svg></button></li>
       </ul>
     </nav>
   </header>
 
-  <main id="inicio">
-    <!-- HERO -->
-    <section class="hero" data-mopa>
-      <div class="hero__fondo" aria-hidden="true">
-        <span class="burbuja b1"></span><span class="burbuja b2"></span><span class="burbuja b3"></span><span class="burbuja b4"></span>
-      </div>
-      <div class="contenedor hero__grid">
-        <div class="hero__texto">
-          <span class="etiqueta"><span class="punto"></span> Hoy quedan 3 huecos disponibles</span>
-          <h1><span class="h1__clave">Limpieza profesional en Madrid</span> Tu espacio, <em>como nuevo</em>.<br>Sin que muevas un dedo.</h1>
-          <p class="hero__sub">Limpieza profesional para hogares y oficinas con productos ecológicos, equipo asegurado y precio cerrado antes de empezar.</p>
-          <div class="hero__acciones">
-            <a class="btn btn--primario btn--lg" href="#presupuesto" data-brillo>Presupuesto en 30 segundos</a>
-            <button class="btn btn--fantasma btn--lg" data-abrir-chat>💬 Pregunta al asistente</button>
-          </div>
-          <ul class="hero__confianza">
-            <li>⭐ 4,9/5 en 1.200+ opiniones</li>
-            <li>🛡️ Seguro de responsabilidad civil</li>
-            <li>🌿 Productos eco certificados</li>
+  <main id="principal">
+    <!-- PORTADA + CALCULADORA -->
+    <section class="portada" id="inicio">
+      <div class="contenedor portada__grid">
+        <div class="portada__texto">
+          <p class="portada__zona"><svg aria-hidden="true"><use href="#i-mapa"/></svg>Madrid capital y alrededores</p>
+          <h1>Limpieza de pisos y oficinas en Madrid</h1>
+          <p class="portada__sub">Una profesional de confianza, con todos los productos, al precio por hora que ves aquí. Sin sorpresas: te lo cerramos antes de empezar.</p>
+          <ul class="portada__puntos">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Desde <strong>15 € la hora</strong>, IVA incluido</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Reserva en un minuto por WhatsApp</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Repaso gratis en 48 h si algo no queda bien</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Cancelación gratis hasta 24 h antes</span></li>
           </ul>
+          <p class="portada__otros">¿Necesitas fin de obra, cristales u otro servicio? <a href="#otros">Pídenos presupuesto</a></p>
         </div>
 
-        <aside class="hero__intro">
-          <span class="sobretitulo">Quiénes somos</span>
-          <h2>TUservicio, limpieza profesional en Madrid</h2>
-          <p>Somos una empresa de limpieza de Madrid formada por un equipo propio, con contrato y seguro, que cuida hogares, oficinas y pisos recién reformados como si fueran suyos.</p>
-          <p>Trabajamos con productos ecológicos certificados, cerramos el precio antes de empezar y, si algo no queda a tu gusto, volvemos a repasarlo gratis. Así de simple es brillar.</p>
-          <ul class="hero__datos">
-            <li><strong>+4.800</strong><span>hogares limpios</span></li>
-            <li><strong>Mismo equipo</strong><span>en cada visita</span></li>
-            <li><strong>Precio cerrado</strong><span>antes de empezar</span></li>
-          </ul>
-        </aside>
+        <form class="calc" id="calculadora" aria-labelledby="calcTitulo">
+          <h2 class="calc__titulo" id="calcTitulo">Calcula tu precio</h2>
+          <fieldset class="calc__grupo">
+            <legend>¿Qué limpiamos?</legend>
+            <div class="segmentos" id="segServicio">
+              <label><input type="radio" name="servicio" value="piso" checked><span><svg aria-hidden="true"><use href="#i-casa"/></svg>Piso</span></label>
+              <label><input type="radio" name="servicio" value="oficina"><span><svg aria-hidden="true"><use href="#i-oficina"/></svg>Oficina</span></label>
+            </div>
+          </fieldset>
+          <div class="calc__grupo">
+            <label class="calc__etiqueta" for="tamano">Tamaño</label>
+            <select id="tamano" name="tamano"></select>
+          </div>
+          <fieldset class="calc__grupo">
+            <legend>¿Cada cuánto?</legend>
+            <div class="opciones" id="optFrecuencia"></div>
+          </fieldset>
+          <fieldset class="calc__grupo" id="grupoExtras">
+            <legend>Extras <small>(opcional)</small></legend>
+            <div class="extras" id="optExtras"></div>
+          </fieldset>
+          <div class="calc__resultado" aria-live="polite">
+            <div>
+              <span class="calc__precio" id="precioTotal">54 €</span>
+              <span class="calc__detalle" id="precioDetalle">3 h × 18 €/h · por visita</span>
+            </div>
+            <a class="btn btn--primario" id="btnContinuar" href="#reservar">Reservar</a>
+          </div>
+          <p class="calc__nota">IVA y productos incluidos. Las horas son orientativas: si tu espacio necesita más o menos, lo ajustamos contigo antes de confirmar.</p>
+        </form>
       </div>
-      <a class="hero__scroll" href="#servicios" aria-label="Bajar a servicios"><span></span></a>
     </section>
 
     <!-- SERVICIOS -->
-    <section class="seccion" id="servicios" data-mopa>
+    <section class="seccion" id="servicios">
       <div class="contenedor">
         <header class="seccion__cabecera">
-          <span class="sobretitulo">Servicios</span>
-          <h2>Lo que hacemos brillar</h2>
-          <p>Elige el servicio y nosotros ponemos el equipo, los productos y la sonrisa.</p>
+          <p class="sobretitulo">Servicios</p>
+          <h2>Qué limpiamos</h2>
+          <p>Nos centramos en dos cosas y las hacemos bien: casas y oficinas.</p>
         </header>
-        <div class="tarjetas" id="tarjetasServicios"><!-- datos:servicios -->
-    <article class="tarjeta" data-servicio="hogar">
-      <span class="tarjeta__destacado">Más pedido</span>
-      <div class="tarjeta__icono">🏠</div>
-      <h3>Hogar</h3>
-      <p>Mantenimiento semanal o puntual: polvo, suelos, baños, cocina y cristales interiores.</p>
-      <div class="tarjeta__pie"><span>desde 59 € <small>/ servicio</small></span><button type="button" data-calcular="hogar">Calcular →</button></div>
-    </article>
-    <article class="tarjeta" data-servicio="oficina">
-      
-      <div class="tarjeta__icono">🏢</div>
-      <h3>Oficinas</h3>
-      <p>Espacios de trabajo impecables, antes de que llegue tu equipo o cuando se va.</p>
-      <div class="tarjeta__pie"><span>desde 69 € <small>/ servicio</small></span><button type="button" data-calcular="oficina">Calcular →</button></div>
-    </article>
-    <article class="tarjeta" data-servicio="obra">
-      
-      <div class="tarjeta__icono">🏗️</div>
-      <h3>Fin de obra</h3>
-      <p>Polvo de obra, restos de pintura y silicona. Entrega lista para vivir o alquilar.</p>
-      <div class="tarjeta__pie"><span>desde 149 € <small>/ servicio</small></span><button type="button" data-calcular="obra">Calcular →</button></div>
-    </article>
-    <article class="tarjeta" data-servicio="profunda">
-      
-      <div class="tarjeta__icono">🧼</div>
-      <h3>A fondo</h3>
-      <p>Esa limpieza de cambio de estación: electrodomésticos por dentro, zócalos, juntas y rincones.</p>
-      <div class="tarjeta__pie"><span>desde 99 € <small>/ servicio</small></span><button type="button" data-calcular="profunda">Calcular →</button></div>
-    </article>
-    <article class="tarjeta" data-servicio="cristales">
-      
-      <div class="tarjeta__icono">🪟</div>
-      <h3>Cristales</h3>
-      <p>Ventanas, mamparas y escaparates sin marcas. Con agua desionizada, sin productos agresivos.</p>
-      <div class="tarjeta__pie"><span>desde 39 € <small>/ servicio</small></span><button type="button" data-calcular="cristales">Calcular →</button></div>
-    </article>
-    <article class="tarjeta" data-servicio="tapiceria">
-      
-      <div class="tarjeta__icono">🛋️</div>
-      <h3>Tapicerías</h3>
-      <p>Sofás, colchones y alfombras con inyección-extracción. Adiós a manchas y ácaros.</p>
-      <div class="tarjeta__pie"><span>desde 49 € <small>/ servicio</small></span><button type="button" data-calcular="tapiceria">Calcular →</button></div>
-    </article>
+        <div class="servicios"><!-- datos:servicios -->
+          <article class="servicio" id="servicio-piso">
+            <div class="servicio__cabeza">
+              <span class="servicio__icono"><svg aria-hidden="true"><use href="#i-casa"/></svg></span>
+              <div><h3>Limpieza de pisos</h3><p class="servicio__precio">desde <strong>15 €</strong> la hora</p></div>
+            </div>
+            <p>Limpieza puntual o periódica de tu casa, con productos y material incluidos.</p>
+            <ul class="lista-check"><li>Polvo en muebles, estantes y superficies</li><li>Aspirado y fregado de todos los suelos</li><li>Baños completos: sanitarios, ducha, grifería y espejos</li><li>Cocina: encimera, fregadero, frontal de armarios y electrodomésticos por fuera</li><li>Hacer camas y vaciar papeleras</li></ul>
+            <div class="servicio__pie"><span>Mínimo 2 h · 18 €/h si es una vez</span><button class="btn btn--primario btn--sm" type="button" data-elegir="piso">Calcular precio</button></div>
+          </article>
+          <article class="servicio" id="servicio-oficina">
+            <div class="servicio__cabeza">
+              <span class="servicio__icono"><svg aria-hidden="true"><use href="#i-oficina"/></svg></span>
+              <div><h3>Limpieza de oficinas</h3><p class="servicio__precio">desde <strong>17 €</strong> la hora</p></div>
+            </div>
+            <p>Oficinas y despachos limpios antes de que llegue tu equipo o cuando se va. Con factura.</p>
+            <ul class="lista-check"><li>Mesas, sillas y puestos de trabajo</li><li>Aspirado y fregado de suelos</li><li>Aseos completos y reposición si nos dejas el material</li><li>Zona de office: encimera, fregadero, microondas y cafetera</li><li>Vaciado de papeleras y reciclaje</li></ul>
+            <div class="servicio__pie"><span>Mínimo 2 h · 20 €/h si es una vez</span><button class="btn btn--primario btn--sm" type="button" data-elegir="oficina">Calcular precio</button></div>
+          </article>
         <!-- /datos:servicios --></div>
-      </div>
-    </section>
-
-    <!-- PRESUPUESTO -->
-    <section class="seccion seccion--suave" id="presupuesto" data-mopa>
-      <div class="contenedor calculadora">
-        <header class="seccion__cabecera seccion__cabecera--izq">
-          <span class="sobretitulo">Presupuesto instantáneo</span>
-          <h2>Tu precio, sin esperar a que te llamen</h2>
-          <p>Mueve los controles y mira cómo cambia el precio. Sin letra pequeña: lo que ves es lo que pagas.</p>
-        </header>
-
-        <form class="calc" id="calc" aria-label="Calculadora de presupuesto">
-          <fieldset class="calc__grupo">
-            <legend>¿Qué limpiamos?</legend>
-            <div class="chips" id="chipsTipo">
-              <label><input type="radio" name="tipo" value="hogar" checked><span>🏠 Hogar</span></label>
-              <label><input type="radio" name="tipo" value="oficina"><span>🏢 Oficina</span></label>
-              <label><input type="radio" name="tipo" value="obra"><span>🏗️ Fin de obra</span></label>
-              <label><input type="radio" name="tipo" value="profunda"><span>🧼 A fondo</span></label>
-            </div>
-          </fieldset>
-
-          <div class="calc__grupo">
-            <label for="metros">Superficie <output id="metrosOut" for="metros">80 m²</output></label>
-            <input type="range" id="metros" name="metros" min="30" max="400" step="5" value="80">
-            <div class="rango__marcas"><span>30 m²</span><span>400 m²</span></div>
+        <aside class="otros" id="otros">
+          <div>
+            <h3>¿Buscas otro tipo de limpieza?</h3>
+            <p>Fin de obra, cristales, limpieza a fondo, tapicerías, pisos turísticos o comunidades: cuéntanos qué necesitas y te preparamos un presupuesto sin compromiso.</p>
           </div>
-
-
-          <fieldset class="calc__grupo">
-            <legend>Frecuencia</legend>
-            <div class="chips" id="chipsFrecuencia">
-              <label><input type="radio" name="frecuencia" value="unica" checked><span>Una vez</span></label>
-              <label><input type="radio" name="frecuencia" value="semanal"><span>Semanal <b>-15%</b></span></label>
-              <label><input type="radio" name="frecuencia" value="quincenal"><span>Quincenal <b>-10%</b></span></label>
-              <label><input type="radio" name="frecuencia" value="mensual"><span>Mensual <b>-5%</b></span></label>
-            </div>
-          </fieldset>
-
-          <fieldset class="calc__grupo">
-            <legend>Extras</legend>
-            <div class="chips chips--check" id="chipsExtras">
-              <label><input type="checkbox" name="extras" value="cristales" data-precio="25"><span>🪟 Cristales +25€</span></label>
-              <label><input type="checkbox" name="extras" value="horno" data-precio="20"><span>🔥 Horno y nevera +20€</span></label>
-              <label><input type="checkbox" name="extras" value="plancha" data-precio="18"><span>👕 Plancha 1h +18€</span></label>
-              <label><input type="checkbox" name="extras" value="tapiceria" data-precio="35"><span>🛋️ Tapicería +35€</span></label>
-            </div>
-          </fieldset>
-        </form>
-
-        <aside class="resumen" aria-live="polite">
-          <div class="resumen__tarjeta">
-            <span class="resumen__titulo">Tu presupuesto</span>
-            <div class="resumen__precio"><span class="moneda">€</span><span id="precioTotal">89</span></div>
-            <p class="resumen__nota" id="precioNota">por servicio · IVA incluido</p>
-            <ul class="resumen__detalle" id="precioDetalle"></ul>
-            <div class="resumen__duracion">⏱️ Duración estimada: <strong id="duracion">3 h</strong> · 👩‍🔧 <strong id="equipo">1 profesional</strong></div>
-            <a class="btn btn--primario btn--bloque" href="#reservar" id="btnReservarPrecio" data-brillo>Reservar este precio</a>
-            <button class="enlace" type="button" data-abrir-chat data-mensaje="¿Qué incluye este presupuesto?">¿Qué incluye? Pregunta al asistente</button>
+          <div class="otros__acciones">
+            <a class="btn btn--whatsapp" data-whatsapp="Hola, quería pedir presupuesto para otro tipo de limpieza: " href="https://wa.me/34649671247" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Escríbenos</a>
+            <a class="btn btn--fantasma" href="mailto:infotuservicioes@gmail.com?subject=Presupuesto%20de%20limpieza"><svg aria-hidden="true"><use href="#i-email"/></svg>Email</a>
           </div>
         </aside>
       </div>
     </section>
 
-    <!-- PRUÉBALO: demo interactiva -->
-    <section class="seccion" id="prueba" data-mopa>
+    <!-- PRECIOS -->
+    <section class="seccion seccion--suave" id="precios">
       <div class="contenedor">
         <header class="seccion__cabecera">
-          <span class="sobretitulo">Pruébalo tú</span>
-          <h2>Pasa la mopa y mira cómo queda</h2>
-          <p>Así de satisfactorio es ver un espacio limpio. Imagina tu casa.</p>
+          <p class="sobretitulo">Precios</p>
+          <h2>Precios claros, por hora</h2>
+          <p>IVA, productos y material incluidos. Si la limpieza es periódica, la hora sale más barata.</p>
         </header>
-        <div class="demo" id="demo">
-          <div class="demo__limpio">
-            <div class="demo__salon">
-              <div class="ventana"></div>
-              <div class="planta"><i></i><i></i><i></i></div>
-              <div class="sofa"></div>
-              <div class="mesa"></div>
-              <div class="lampara"></div>
-            </div>
-            <div class="demo__brillo" aria-hidden="true">✨</div>
-          </div>
-          <canvas class="demo__sucio" id="lienzoSucio" aria-label="Pasa el ratón para limpiar la escena"></canvas>
-          <div class="demo__pista" id="demoPista">🧽 Pasa la mopa por aquí</div>
-          <div class="demo__barra"><span id="demoPorcentaje">0% limpio</span><div><i id="demoRelleno"></i></div></div>
-        </div>
-        <p class="demo__cta">¿Prefieres que lo hagamos nosotros? <a class="btn btn--primario btn--sm" href="#presupuesto" data-brillo>Calcula tu precio</a></p>
+        <div class="tarifas"><!-- datos:precios -->
+          <article class="tarifa">
+            <h3>Limpieza de piso</h3>
+            <table>
+              <thead><tr><th scope="col">Frecuencia</th><th scope="col">Precio por hora</th></tr></thead>
+              <tbody><tr><th scope="row">Una vez</th><td><strong>18 €</strong></td></tr><tr><th scope="row">Cada 2 semanas</th><td><strong>16 €</strong></td></tr><tr><th scope="row">Cada semana</th><td><strong>15 €</strong></td></tr></tbody>
+            </table>
+            <h4>Horas orientativas</h4>
+            <ul class="tarifa__horas"><li><span>Hasta 50 m² · estudio o 1 dormitorio</span><b>2 h</b></li><li><span>51–70 m² · 2 dormitorios</span><b>2,5 h</b></li><li><span>71–90 m² · 2–3 dormitorios</span><b>3 h</b></li><li><span>91–120 m² · 3–4 dormitorios</span><b>3,5 h</b></li><li><span>121–150 m² · 4 o más dormitorios</span><b>4 h</b></li><li><span>Más de 150 m² o chalet</span><b>a medida</b></li></ul>
+            <p class="tarifa__nota">Mínimo 2 horas por visita.</p>
+          </article>
+          <article class="tarifa">
+            <h3>Limpieza de oficina</h3>
+            <table>
+              <thead><tr><th scope="col">Frecuencia</th><th scope="col">Precio por hora</th></tr></thead>
+              <tbody><tr><th scope="row">Una vez</th><td><strong>20 €</strong></td></tr><tr><th scope="row">Cada 2 semanas</th><td><strong>18 €</strong></td></tr><tr><th scope="row">Cada semana</th><td><strong>17 €</strong></td></tr></tbody>
+            </table>
+            <h4>Horas orientativas</h4>
+            <ul class="tarifa__horas"><li><span>Hasta 80 m² · hasta 8 puestos</span><b>2 h</b></li><li><span>81–150 m² · hasta 15 puestos</span><b>3 h</b></li><li><span>151–250 m² · hasta 25 puestos</span><b>4 h</b></li><li><span>Más de 250 m²</span><b>a medida</b></li></ul>
+            <p class="tarifa__nota">Mínimo 2 horas por visita.</p>
+          </article>
+        <!-- /datos:precios --></div>
+        <p class="tarifas__extras">Los extras (horno o nevera por dentro, plancha, cristales) suman tiempo a la misma tarifa por hora. ¿Más de 150 m², un chalet o una oficina grande? <a href="#otros">Te hacemos un presupuesto a medida</a>.</p>
       </div>
     </section>
 
     <!-- CÓMO FUNCIONA -->
-    <section class="seccion seccion--suave" id="como-funciona" data-mopa>
+    <section class="seccion" id="como-funciona">
       <div class="contenedor">
         <header class="seccion__cabecera">
-          <span class="sobretitulo">Cómo funciona</span>
-          <h2>Tres pasos y a disfrutar</h2>
+          <p class="sobretitulo">Cómo funciona</p>
+          <h2>Reservar es así de fácil</h2>
         </header>
         <ol class="pasos">
-          <li class="paso"><span class="paso__num">1</span><h3>Configura</h3><p>Dinos qué, cuánto y cuándo. Precio cerrado al momento.</p></li>
-          <li class="paso"><span class="paso__num">2</span><h3>Reserva</h3><p>Elige día y hora. Te confirmamos por WhatsApp en menos de 10 minutos.</p></li>
-          <li class="paso"><span class="paso__num">3</span><h3>Brilla</h3><p>Llegamos puntuales, con todo el material. Si no quedas contento, repetimos gratis.</p></li>
+          <li class="paso"><span class="paso__num">1</span><h3>Calcula tu precio</h3><p>Elige piso u oficina, el tamaño y cada cuánto. Ves el precio al momento.</p></li>
+          <li class="paso"><span class="paso__num">2</span><h3>Elige día y hora</h3><p>Nos mandas la reserva por WhatsApp o email y te la confirmamos con el precio cerrado.</p></li>
+          <li class="paso"><span class="paso__num">3</span><h3>Nosotros limpiamos</h3><p>Llegamos con todo el material. Pagas después, cuando lo hayas revisado.</p></li>
         </ol>
-        <div class="metricas" id="metricas">
-          <div class="metrica"><strong data-contador="4800">0</strong><span>hogares limpios</span></div>
-          <div class="metrica"><strong data-contador="26000">0</strong><span>horas devueltas a nuestros clientes</span></div>
-          <div class="metrica"><strong data-contador="98" data-sufijo="%">0</strong><span>repiten con nosotros</span></div>
-          <div class="metrica"><strong data-contador="0">0</strong><span>productos tóxicos usados</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- OPINIONES -->
-    <section class="seccion" id="opiniones" data-mopa>
-      <div class="contenedor">
-        <header class="seccion__cabecera">
-          <span class="sobretitulo">Opiniones</span>
-          <h2>Lo dicen quienes ya brillan</h2>
-        </header>
-        <div class="opiniones" id="opinionesLista"></div>
-        <div class="opiniones__puntos" id="opinionesPuntos" role="tablist"></div>
+        <ul class="garantias">
+          <li><span class="garantias__icono"><svg aria-hidden="true"><use href="#i-precio"/></svg></span><div><h3>Precio cerrado</h3><p>Te decimos las horas y el total antes de confirmar. No hay suplementos después.</p></div></li>
+          <li><span class="garantias__icono"><svg aria-hidden="true"><use href="#i-producto"/></svg></span><div><h3>Todo incluido</h3><p>Traemos productos, bayetas, fregona y aspiradora. Tú no tienes que comprar nada.</p></div></li>
+          <li><span class="garantias__icono"><svg aria-hidden="true"><use href="#i-repaso"/></svg></span><div><h3>Repaso gratis</h3><p>Si algo no queda bien, volvemos a repasarlo sin coste en las 48 horas siguientes.</p></div></li>
+          <li><span class="garantias__icono"><svg aria-hidden="true"><use href="#i-calendario"/></svg></span><div><h3>Sin permanencia</h3><p>Cambia o cancela gratis hasta 24 horas antes. Los servicios periódicos se pueden dejar cuando quieras.</p></div></li>
+        </ul>
       </div>
     </section>
 
     <!-- RESERVAR -->
-    <section class="seccion seccion--oscura" id="reservar" data-mopa>
+    <section class="seccion seccion--oscura" id="reservar">
       <div class="contenedor reserva">
         <div class="reserva__texto">
-          <span class="sobretitulo sobretitulo--claro">Reserva</span>
-          <h2>Elige el día y nosotros hacemos el resto</h2>
-          <p>Rellena el formulario y te confirmamos por WhatsApp o email en menos de 10 minutos en horario laboral.</p>
-          <ul class="garantias">
-            <li>✅ Cancelación gratuita hasta 24 h antes</li>
-            <li>✅ Mismo equipo en cada visita</li>
-            <li>✅ Pago seguro después del servicio</li>
-          </ul>
+          <p class="sobretitulo sobretitulo--claro">Reserva</p>
+          <h2>Elige el día y te lo confirmamos</h2>
+          <p>Rellena tus datos y se abrirá WhatsApp con la reserva ya escrita. Solo tienes que enviarla. Te respondemos de lunes a sábado, de 8:00 a 20:00.</p>
+          <div class="reserva__resumen" id="formResumen" aria-live="polite"></div>
+          <a class="enlace enlace--claro" href="#calculadora">Cambiar servicio, tamaño o frecuencia</a>
           <div class="reserva__contacto">
-            <a class="btn btn--whatsapp" id="reservaWhatsapp" href="https://wa.me/34649671247" target="_blank" rel="noopener">WhatsApp 649 671 247</a>
-            <a class="btn btn--fantasma btn--claro" id="reservaLlamar" href="tel:+34649671247">📞 Llamar</a>
+            <a class="btn btn--whatsapp" data-whatsapp="Hola, quería información sobre la limpieza." href="https://wa.me/34649671247" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>WhatsApp</a>
+            <a class="btn btn--claro" href="tel:+34649671247"><svg aria-hidden="true"><use href="#i-telefono"/></svg>Llamar</a>
           </div>
         </div>
         <form class="formulario" id="formReserva" novalidate>
           <div class="campo"><label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" autocomplete="name" required placeholder="Ana García"></div>
           <div class="campo"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" autocomplete="tel" required placeholder="600 000 000"></div>
-          <div class="campo campo--ancho"><label for="direccion">Dirección</label><input id="direccion" name="direccion" type="text" autocomplete="street-address" required placeholder="Calle, número, ciudad"></div>
+          <div class="campo campo--ancho"><label for="direccion">Dirección</label><input id="direccion" name="direccion" type="text" autocomplete="street-address" required placeholder="Calle, número, piso"></div>
+          <div class="campo"><label for="cp">Código postal</label><input id="cp" name="cp" type="text" inputmode="numeric" autocomplete="postal-code" required pattern="[0-9]{5}" maxlength="5" placeholder="28001"></div>
           <div class="campo"><label for="fecha">Fecha</label><input id="fecha" name="fecha" type="date" required></div>
-          <div class="campo"><label for="hora">Franja horaria</label>
+          <div class="campo campo--ancho"><label for="hora">Franja horaria</label>
             <select id="hora" name="hora" required>
-              <option value="Mañana (8-12h)">Mañana (8–12 h)</option>
-              <option value="Mediodía (12-16h)">Mediodía (12–16 h)</option>
-              <option value="Tarde (16-20h)">Tarde (16–20 h)</option>
+              <option value="Mañana (8-12 h)">Mañana (8–12 h)</option>
+              <option value="Mediodía (12-16 h)">Mediodía (12–16 h)</option>
+              <option value="Tarde (16-20 h)">Tarde (16–20 h)</option>
             </select>
           </div>
-          <div class="campo campo--ancho"><label for="notas">Notas (opcional)</label><textarea id="notas" name="notas" rows="2" placeholder="Mascotas, llaves, zonas a las que prestar atención..."></textarea></div>
-          <div class="campo campo--ancho formulario__resumen" id="formResumen"></div>
+          <div class="campo campo--ancho"><label for="notas">Notas <small>(opcional)</small></label><textarea id="notas" name="notas" rows="3" placeholder="Mascotas, cómo entrar, zonas a las que prestar atención..."></textarea></div>
+          <p class="formulario__error" id="formError" role="alert" hidden></p>
           <div class="campo campo--ancho formulario__acciones">
-            <button class="btn btn--primario btn--lg" type="submit" data-brillo>Confirmar por WhatsApp</button>
-            <button class="btn btn--fantasma btn--lg btn--claro" type="button" id="btnEmail">Enviar por email</button>
+            <button class="btn btn--whatsapp btn--lg" type="submit"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Enviar por WhatsApp</button>
+            <button class="btn btn--fantasma btn--lg" type="button" id="btnEmail"><svg aria-hidden="true"><use href="#i-email"/></svg>Enviar por email</button>
           </div>
-          <p class="formulario__ok" id="formOk" hidden>🎉 ¡Perfecto! Se abrirá WhatsApp con tu reserva lista para enviar.</p>
+          <p class="formulario__legal">Usamos tus datos solo para gestionar esta reserva.</p>
         </form>
       </div>
     </section>
 
+    <!-- ZONAS -->
+    <section class="seccion" id="zonas">
+      <div class="contenedor">
+        <header class="seccion__cabecera">
+          <p class="sobretitulo">Zonas</p>
+          <h2>Limpieza a domicilio en Madrid y alrededores</h2>
+          <p>Trabajamos en todos los distritos de Madrid y en los municipios a menos de 30 km. ¿No ves el tuyo? <a href="#otros">Pregúntanos</a>.</p>
+        </header>
+        <div class="zonas"><!-- datos:zonas --><div><h3>Madrid capital</h3><ul class="zonas__lista"><li>Centro</li><li>Arganzuela</li><li>Retiro</li><li>Salamanca</li><li>Chamartín</li><li>Tetuán</li><li>Chamberí</li><li>Fuencarral-El Pardo</li><li>Moncloa-Aravaca</li><li>Latina</li><li>Carabanchel</li><li>Usera</li><li>Puente de Vallecas</li><li>Moratalaz</li><li>Ciudad Lineal</li><li>Hortaleza</li><li>Villaverde</li><li>Villa de Vallecas</li><li>Vicálvaro</li><li>San Blas-Canillejas</li><li>Barajas</li></ul></div><div><h3>Alrededores</h3><ul class="zonas__lista"><li>Alcobendas</li><li>San Sebastián de los Reyes</li><li>Tres Cantos</li><li>Pozuelo de Alarcón</li><li>Majadahonda</li><li>Las Rozas</li><li>Boadilla del Monte</li><li>Alcorcón</li><li>Móstoles</li><li>Leganés</li><li>Getafe</li><li>Fuenlabrada</li><li>Rivas-Vaciamadrid</li><li>Coslada</li><li>San Fernando de Henares</li><li>Torrejón de Ardoz</li></ul></div><!-- /datos:zonas --></div>
+      </div>
+    </section>
+
     <!-- FAQ -->
-    <section class="seccion" id="faq" data-mopa>
+    <section class="seccion seccion--suave" id="faq">
       <div class="contenedor contenedor--estrecho">
         <header class="seccion__cabecera">
-          <span class="sobretitulo">Preguntas frecuentes</span>
-          <h2>Lo que todo el mundo nos pregunta</h2>
+          <p class="sobretitulo">Preguntas frecuentes</p>
+          <h2>Lo que nos preguntáis antes de reservar</h2>
         </header>
-        <div class="faq" id="faqLista"><!-- datos:faq --><details><summary>¿Tengo que estar en casa durante la limpieza?</summary><p>No es necesario. Muchos clientes nos dejan llaves o nos abren a distancia. Todo el equipo está identificado, asegurado y con contrato.</p></details><details><summary>¿Traéis vuestros productos y material?</summary><p>Sí, siempre. Trabajamos con productos ecológicos certificados y aspiradores con filtro HEPA. Si prefieres que usemos los tuyos, dínoslo en las notas.</p></details><details><summary>¿Cómo se paga?</summary><p>Después del servicio, cuando lo hayas revisado: tarjeta, Bizum o transferencia. Para servicios recurrentes, factura mensual.</p></details><details><summary>¿Qué pasa si no quedo satisfecho?</summary><p>Volvemos y lo repasamos sin coste en las siguientes 48 horas. Es nuestra garantía TUservicio.</p></details><details><summary>¿Puedo cancelar o cambiar la fecha?</summary><p>Sí, gratis hasta 24 horas antes desde el mismo WhatsApp de confirmación. Con menos antelación se cobra el 50 %.</p></details><details><summary>¿En qué zonas trabajáis?</summary><p>Madrid capital y municipios a menos de 30 km. Para otras zonas, escríbenos y te decimos si podemos.</p></details><!-- /datos:faq --></div>
-        <p class="faq__mas">¿No encuentras tu respuesta? <button class="enlace" data-abrir-chat>Pregúntale al asistente</button></p>
+        <div class="faq"><!-- datos:faq --><details><summary>¿Qué incluye la limpieza de un piso?</summary><p>Polvo en todas las superficies, aspirado y fregado de suelos, baños completos, cocina por fuera (encimera, fregadero, frontales y electrodomésticos), hacer camas y vaciar papeleras. Horno o nevera por dentro, plancha y cristales se añaden como extras.</p></details><details><summary>¿Cuántas horas necesito?</summary><p>Como referencia, un piso de 70 a 90 m² son unas 3 horas. La calculadora te propone las horas según el tamaño; si tu casa necesita más o menos, lo ajustamos contigo antes de empezar.</p></details><details><summary>¿Traéis los productos y el material?</summary><p>Sí, están incluidos en el precio. Si prefieres que usemos los tuyos, dínoslo en las notas de la reserva.</p></details><details><summary>¿Tengo que estar en casa durante la limpieza?</summary><p>No es necesario. Puedes dejarnos las llaves o abrirnos a distancia. Te avisamos por WhatsApp al terminar.</p></details><details><summary>¿Cómo se paga?</summary><p>Después del servicio, cuando lo hayas revisado: tarjeta, Bizum o transferencia. Para servicios periódicos, una factura al mes.</p></details><details><summary>¿Qué pasa si no quedo satisfecho?</summary><p>Volvemos y lo repasamos sin coste en las siguientes 48 horas.</p></details><details><summary>¿Puedo cancelar o cambiar la fecha?</summary><p>Sí, gratis hasta 24 horas antes desde el mismo WhatsApp de confirmación. Con menos antelación se cobra el 50 %.</p></details><details><summary>¿Hacéis fin de obra, cristales, tapicerías u otros servicios?</summary><p>Escríbenos por WhatsApp o email contándonos qué necesitas y te preparamos un presupuesto sin compromiso.</p></details><details><summary>¿En qué zonas trabajáis?</summary><p>Madrid capital y municipios a menos de 30 km. Para otras zonas, escríbenos y te decimos si podemos.</p></details><!-- /datos:faq --></div>
+        <p class="faq__mas">¿Tienes otra duda? Escríbenos por <a data-whatsapp="Hola, tengo una pregunta: " href="https://wa.me/34649671247" target="_blank" rel="noopener">WhatsApp</a> o a <a href="mailto:infotuservicioes@gmail.com">infotuservicioes@gmail.com</a>.</p>
       </div>
     </section>
   </main>
@@ -527,51 +461,29 @@
     <div class="contenedor pie__grid">
       <div>
         <a class="logo logo--pie" href="#inicio" aria-label="TUservicio, volver al inicio"><svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true"><defs><linearGradient id="lgp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#0f766e"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#lgp)"/><path d="M13 31 L32 15 L51 31" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 31 V39 a11 11 0 0 0 22 0 V31" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/><path d="M50 8 l1.6 4.4 4.4 1.6 -4.4 1.6 -1.6 4.4 -1.6 -4.4 -4.4 -1.6 4.4 -1.6z" fill="#a3e635"/></svg><span class="logo__nombre"><b>TU</b>servicio</span></a>
-        <p>Limpieza profesional con productos ecológicos. Hogares, oficinas y fin de obra.</p>
+        <p>Limpieza de pisos y oficinas en Madrid.</p>
       </div>
       <div>
-        <h3>Contacto</h3>
-        <p><a id="pieTelefono" href="tel:+34649671247">+34 649 671 247</a><br><a id="pieEmail" href="mailto:infotuservicioes@gmail.com">infotuservicioes@gmail.com</a></p>
+        <h2>Contacto</h2>
+        <p><a href="tel:+34649671247">+34 649 671 247</a><br><a href="mailto:infotuservicioes@gmail.com">infotuservicioes@gmail.com</a></p>
       </div>
       <div>
-        <h3>Horario</h3>
+        <h2>Horario</h2>
         <p>Lunes a sábado<br>8:00 – 20:00</p>
       </div>
       <div>
-        <h3>Legal</h3>
-        <p><a href="#">Aviso legal</a><br><a href="#">Privacidad</a></p>
+        <h2>Servicios</h2>
+        <p><a href="#servicio-piso">Limpieza de pisos</a><br><a href="#servicio-oficina">Limpieza de oficinas</a><br><a href="#otros">Otros servicios</a></p>
       </div>
     </div>
-    <p class="pie__copy">© <span id="anio"></span> TUservicio · Hecho con 🧽 y mucho cariño</p>
+    <p class="pie__copy">© <span id="anio">2026</span> TUservicio · Madrid</p>
   </footer>
 
-  <!-- CHAT -->
-  <button class="chat__burbuja" id="chatBurbuja" aria-label="Abrir chat con el asistente" aria-expanded="false" aria-controls="chatPanel">
-    <span class="chat__avatar">✨</span>
-    <span class="chat__badge" id="chatBadge">1</span>
-  </button>
-  <section class="chat" id="chatPanel" aria-label="Chat con el asistente" hidden>
-    <header class="chat__cabecera">
-      <div class="chat__quien">
-        <span class="chat__avatar chat__avatar--sm">✨</span>
-        <div><strong>Asistente TUservicio</strong><small><span class="punto punto--verde"></span> Responde al instante</small></div>
-      </div>
-      <button class="chat__cerrar" id="chatCerrar" aria-label="Cerrar chat">✕</button>
-    </header>
-    <div class="chat__mensajes" id="chatMensajes" role="log" aria-live="polite"></div>
-    <div class="chat__chips" id="chatChips"></div>
-    <form class="chat__form" id="chatForm">
-      <input id="chatInput" type="text" placeholder="Escribe tu pregunta..." autocomplete="off" aria-label="Mensaje">
-      <button type="submit" aria-label="Enviar">➤</button>
-    </form>
-  </section>
-
-  <a class="whatsapp" id="whatsappFlotante" href="#" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
-    <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.5 1.9 6.4L4 29l7.9-2a12.3 12.3 0 0 0 4.1.7c6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.3 0-2.6-.3-3.8-.9l-.3-.2-4.4 1.1 1.2-4.2-.2-.3a9.6 9.6 0 0 1-1.6-5.3C6.9 9.6 11 5.6 16 5.6s9.1 4 9.1 9.3-4.1 9.8-9.1 9.8zm5.3-7.2c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></svg>
+  <a class="whatsapp" data-whatsapp="Hola, quería información sobre la limpieza." href="https://wa.me/34649671247" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg width="28" height="28" aria-hidden="true"><use href="#i-whatsapp"/></svg>
   </a>
 
-  <script src="js/datos.js" defer></script>
-  <script src="js/main.js" defer></script>
-  <script src="js/chat.js" defer></script>
+  <script src="js/datos.js?v=2" defer></script>
+  <script src="js/main.js?v=2" defer></script>
 </body>
 </html>

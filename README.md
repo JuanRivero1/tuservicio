@@ -4,23 +4,20 @@ Web estática (HTML + CSS + JS, sin frameworks ni build) para una empresa de lim
 
 ## Qué tiene
 
-- **Hero** con titular, llamadas a la acción y una introducción de la empresa.
-- **Transición de mopa** al empezar a hacer scroll (una sola vez por visita).
-- **Calculadora de presupuesto instantáneo**: tipo de servicio, metros, frecuencia y extras, con precio, duración y equipo en tiempo real.
-- **Sección "Pruébalo"**: una escena sucia que el visitante limpia pasando la mopa (canvas), con porcentaje de limpieza y recompensa al llegar al 100 %.
-- **Asistente**, un chat que responde al instante (precios, zonas, horarios, garantías) y calcula presupuestos desde el propio chat («80 m² hogar»). Funciona 100 % en el navegador, sin servidor.
-- **Reserva en un paso** que abre WhatsApp o el correo con el mensaje ya redactado.
-- Modo claro/oscuro, barra de progreso, contadores animados, opiniones en carrusel, FAQ, confeti al reservar y respeto a `prefers-reduced-motion`.
+- **Portada con calculadora**: piso u oficina, tamaño, frecuencia y extras, con el precio por hora y el total al momento.
+- **Servicios**: limpieza de pisos y de oficinas con lo que incluye cada una. Para cualquier otro servicio (fin de obra, cristales, tapicerías...), la web invita a pedir presupuesto por WhatsApp o email.
+- **Precios** por hora y frecuencia, con las horas orientativas por tamaño.
+- **Reserva**: formulario que abre WhatsApp o el correo con el mensaje ya redactado.
+- Cómo funciona, garantías, zonas de Madrid, preguntas frecuentes, modo claro/oscuro y botón flotante de WhatsApp.
 
 ## Estructura
 
 ```
 index.html            página única
 css/styles.css        estilos (variables en :root; tema oscuro con [data-tema="oscuro"])
-js/datos.js           configuración: teléfono, email, tarifas, servicios, opiniones, FAQ y respuestas del chat
-js/main.js            interacción de la página
-js/chat.js            asistente de chat
-assets/favicon.svg
+js/datos.js           configuración: teléfono, email, tarifas por hora, tamaños, extras, servicios, FAQ y zonas
+js/main.js            calculadora, reserva, menú y tema
+assets/               favicon, iconos, logos e imagen para compartir
 vercel.json           cabeceras y URLs limpias
 ```
 
@@ -29,10 +26,16 @@ vercel.json           cabeceras y URLs limpias
 Casi todo lo editable está en `js/datos.js`:
 
 - `config.telefono` (sin `+` ni espacios, para WhatsApp), `config.email`, ciudad y horario.
-- `tarifas` y `descuentos` de la calculadora.
-- `servicios`, `opiniones`, `faq` y la base de `conocimiento` del chat (palabras clave → respuesta).
+- `tarifas`: precio por hora de cada frecuencia, horas mínimas y horas orientativas por tamaño. `extras`: tiempo que suma cada extra.
+- `servicios`, `faq` y `zonas`.
 
-Los colores se cambian en las variables de `css/styles.css` (`--primario`, `--acento`, ...).
+Después de cambiar servicios, tarifas, FAQ o zonas, copia los datos al HTML estático (para Google):
+
+```bash
+node .claude/skills/tuservicio-seo/scripts/sincronizar_html.mjs
+```
+
+`css/` y `js/` se sirven con caché de un año: al cambiarlos, sube el `?v=` de sus enlaces en `index.html`.
 
 ## Desarrollo local
 

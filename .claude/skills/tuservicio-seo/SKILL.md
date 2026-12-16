@@ -17,8 +17,8 @@ Esta skill sirve para tres tipos de trabajo, que se combinan a menudo:
 
 ## Cómo es la web (y por qué importa para el SEO)
 
-- `index.html` es la única página. Las secciones van por anclas (`#servicios`, `#presupuesto`, `#prueba`, `#opiniones`, `#reservar`, `#faq`).
-- `js/datos.js` es la fuente única de teléfono, email, servicios, tarifas, opiniones y FAQ. `js/main.js` los pinta en el navegador. Google ejecuta JavaScript, pero con retraso y no siempre; otros buscadores y las vistas previas de redes sociales no. Por eso las tarjetas de servicios, las preguntas frecuentes y el JSON-LD (`CleaningService` + `FAQPage`) también están en el HTML estático, entre marcadores `<!-- datos:servicios -->`, `<!-- datos:faq -->` y `<!-- datos:jsonld -->` de `index.html`.
+- `index.html` es la única página. Las secciones van por anclas (`#calculadora`, `#servicios`, `#precios`, `#como-funciona`, `#reservar`, `#zonas`, `#faq`).
+- `js/datos.js` es la fuente única de teléfono, email, servicios, tarifas, FAQ y zonas. `js/main.js` solo pinta la calculadora. Google ejecuta JavaScript, pero con retraso y no siempre; otros buscadores y las vistas previas de redes sociales no. Por eso las tarjetas de servicios, la tabla de precios, las zonas, las preguntas frecuentes y el JSON-LD (`CleaningService` + `FAQPage`) están en el HTML estático, entre marcadores `<!-- datos:servicios -->`, `<!-- datos:precios -->`, `<!-- datos:zonas -->`, `<!-- datos:faq -->` y `<!-- datos:jsonld -->` de `index.html`.
 - **Esos bloques no se editan a mano**: los genera `scripts/sincronizar_html.mjs` a partir de `js/datos.js`. Cada vez que cambien servicios, precios "desde", FAQ, teléfono o email en `datos.js`, ejecútalo desde la raíz del repo:
 
   ```bash
@@ -26,8 +26,8 @@ Esta skill sirve para tres tipos de trabajo, que se combinan a menudo:
   node .claude/skills/tuservicio-seo/scripts/sincronizar_html.mjs --comprobar   # solo comprueba; sale con 1 si está desfasado
   ```
 
-  Así la web, los datos estructurados y el chat dicen siempre lo mismo, que es lo que Google exige (información incoherente entre la web, la ficha de Google y los directorios penaliza). El horario del JSON-LD está en la constante `HORARIO` del script.
-- Las opiniones se quedan solo en JavaScript a propósito: son de ejemplo hasta que el usuario las sustituya (ver "Datos reales").
+  Así la web y los datos estructurados dicen siempre lo mismo, que es lo que Google exige (información incoherente entre la web, la ficha de Google y los directorios penaliza). El horario del JSON-LD está en la constante `HORARIO` del script.
+- La web no muestra opiniones ni cifras: se quitaron porque eran de ejemplo. Añádelas solo cuando sean reales (ver "Datos reales").
 - La imagen para compartir (`assets/og-tuservicio.jpg`, 1200×630) se genera con Chrome sin interfaz desde `assets/og-tuservicio.html` de esta skill. Regénérala si cambia el lema, el teléfono, el logo o los colores (comandos en `references/plantillas.md`, sección 5). El logo y los iconos (`assets/logo-512.png`, `assets/marca/`) son de la skill `tuservicio-marca`.
 - `vercel.json` tiene `cleanUrls: true`: un archivo `limpieza-fin-de-obra-madrid.html` se sirve como `/limpieza-fin-de-obra-madrid`. Así se crean páginas nuevas sin tocar configuración.
 - El idioma de la web, los textos y los nombres del código están en español. Mantenlo.
@@ -75,7 +75,7 @@ Una página por intención de búsqueda fuerte posiciona mucho mejor que una sol
 
 Cada página nueva:
 
-- Es un `.html` en la raíz que reutiliza `css/styles.css`, la cabecera, el pie y los scripts (`js/datos.js`, `js/main.js`, `js/chat.js`) para mantener el chat y el botón de WhatsApp. Si `main.js` falla porque busca elementos que la página no tiene, protégelo comprobando que el elemento existe antes de usarlo, en lugar de duplicar HTML vacío.
+- Es un `.html` en la raíz que reutiliza `css/styles.css`, la cabecera, el pie y los scripts (`js/datos.js`, `js/main.js`) para mantener el botón de WhatsApp. Si `main.js` falla porque busca elementos que la página no tiene, protégelo comprobando que el elemento existe antes de usarlo, en lugar de duplicar HTML vacío.
 - Tiene su propio título, descripción, canonical, H1 y JSON-LD `Service`.
 - Lleva al menos 300–500 palabras útiles y propias: qué incluye, cuánto cuesta (coherente con las tarifas de `js/datos.js`), cuánto tarda, preguntas frecuentes de ese servicio y una llamada clara a WhatsApp y a la calculadora.
 - Se enlaza desde `index.html` (tarjeta del servicio o pie) y se añade a `sitemap.xml`.
@@ -100,11 +100,7 @@ Para un negocio local, la ficha de Google Business y las opiniones pesan tanto c
 
 ## Datos reales
 
-La web se construyó con algunas cifras de ejemplo. Antes de marcarlas en datos estructurados o repetirlas en páginas nuevas, confirma con el usuario que son reales:
-
-- "4,9/5 en 1.200+ opiniones", "+4.800 hogares limpios", "26.000 horas", "98 % repiten".
-- Las cinco opiniones de `js/datos.js`.
-- Ecolabel, filtro HEPA, seguro de responsabilidad civil y zonas concretas de Madrid.
+La primera versión tenía cifras y opiniones de ejemplo («4,9/5 en 1.200+ opiniones», «+4.800 hogares», cinco opiniones inventadas) y sellos sin confirmar (Ecolabel, filtro HEPA, seguro de responsabilidad civil). En el rediseño de diciembre de 2026 se quitaron todos. No los vuelvas a poner, ni otros parecidos, sin que el usuario confirme que son reales.
 
 Nunca pongas `aggregateRating` ni `review` en JSON-LD con opiniones inventadas. Las directrices de Google lo prohíben y puede retirar todos los resultados enriquecidos del sitio, y además engaña a los clientes. Si no hay opiniones reales todavía, omite esas propiedades y sugiere al usuario sustituir las cifras de ejemplo por datos verdaderos o por afirmaciones que no necesiten números.
 
