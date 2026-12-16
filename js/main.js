@@ -24,16 +24,30 @@
   });
   pintarTema();
 
-  /* ---------- Menú móvil y cabecera ---------- */
-  const btnMenu = $("#btnMenu"), enlaces = $("#enlaces");
-  const cerrarMenu = () => { enlaces.classList.remove("abierto"); btnMenu.setAttribute("aria-expanded", "false"); };
-  btnMenu.addEventListener("click", () => {
-    const abierto = enlaces.classList.toggle("abierto");
-    btnMenu.setAttribute("aria-expanded", String(abierto));
-  });
-  enlaces.addEventListener("click", (e) => { if (e.target.closest("a")) cerrarMenu(); });
+  /* ---------- Cabecera y pestañas de sección ---------- */
   const cabecera = $("#cabecera");
-  addEventListener("scroll", () => cabecera.classList.toggle("con-sombra", scrollY > 10), { passive: true });
+  const enlaces = $("#enlaces");
+  const pestanas = $$("a", enlaces);
+  const secciones = pestanas.map((a) => $(a.hash));
+  // Marca la pestaña de la sección que está bajo la cabecera y, en móvil, la desliza a la vista.
+  function marcarSeccion() {
+    cabecera.classList.toggle("con-sombra", scrollY > 10);
+    const linea = cabecera.getBoundingClientRect().bottom + 40;
+    let actual = -1;
+    secciones.forEach((s, i) => { if (s.getBoundingClientRect().top <= linea) actual = i; });
+    pestanas.forEach((a, i) => {
+      const activa = i === actual;
+      if (activa === a.classList.contains("activo")) return;
+      a.classList.toggle("activo", activa);
+      if (activa) {
+        a.setAttribute("aria-current", "true");
+        const izq = a.offsetLeft - (enlaces.clientWidth - a.offsetWidth) / 2;
+        enlaces.scrollTo({ left: izq, behavior: reducirMovimiento ? "auto" : "smooth" });
+      } else a.removeAttribute("aria-current");
+    });
+  }
+  addEventListener("scroll", marcarSeccion, { passive: true });
+  marcarSeccion();
 
   /* ---------- Enlaces de WhatsApp con mensaje ---------- */
   $$("[data-whatsapp]").forEach((a) => { a.href = enlaceWhatsapp(a.dataset.whatsapp); });

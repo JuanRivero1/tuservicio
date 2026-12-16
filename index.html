@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
   <!-- css y js se sirven con caché de un año: sube ?v= al cambiarlos -->
-  <link rel="stylesheet" href="css/styles.css?v=2">
+  <link rel="stylesheet" href="css/styles.css?v=3">
   <script>try { const t = localStorage.getItem("tema"); if (t) document.documentElement.dataset.tema = t; } catch (e) {}</script>
   <!-- datos:jsonld -->
   <script type="application/ld+json">
@@ -234,17 +234,18 @@
         <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#0f766e"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#lg)"/><path d="M13 31 L32 15 L51 31" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 31 V39 a11 11 0 0 0 22 0 V31" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/><path d="M50 8 l1.6 4.4 4.4 1.6 -4.4 1.6 -1.6 4.4 -1.6 -4.4 -4.4 -1.6 4.4 -1.6z" fill="#a3e635"/></svg>
         <span class="logo__nombre"><b>TU</b>servicio</span>
       </a>
-      <button class="nav__menu" id="btnMenu" aria-expanded="false" aria-controls="enlaces" aria-label="Abrir menú"><span></span><span></span><span></span></button>
       <ul class="nav__enlaces" id="enlaces">
         <li><a href="#servicios">Servicios</a></li>
         <li><a href="#precios">Precios</a></li>
         <li><a href="#como-funciona">Cómo funciona</a></li>
         <li><a href="#zonas">Zonas</a></li>
         <li><a href="#faq">Preguntas</a></li>
-        <li class="nav__tel"><a href="tel:+34649671247"><svg aria-hidden="true"><use href="#i-telefono"/></svg>649 671 247</a></li>
-        <li class="nav__cta"><a class="btn btn--primario btn--sm" href="#calculadora">Reservar</a></li>
-        <li><button class="tema" id="btnTema" type="button" aria-label="Cambiar a tema oscuro" title="Cambiar tema"><svg aria-hidden="true"><use href="#i-luna"/></svg></button></li>
       </ul>
+      <div class="nav__acciones">
+        <a class="nav__tel" href="tel:+34649671247" aria-label="Llamar al 649 671 247"><svg aria-hidden="true"><use href="#i-telefono"/></svg><span>649 671 247</span></a>
+        <a class="btn btn--primario btn--sm" href="#calculadora">Reservar</a>
+        <button class="tema" id="btnTema" type="button" aria-label="Cambiar a tema oscuro" title="Cambiar tema"><svg aria-hidden="true"><use href="#i-luna"/></svg></button>
+      </div>
     </nav>
   </header>
 
@@ -484,6 +485,6 @@
   </a>
 
   <script src="js/datos.js?v=2" defer></script>
-  <script src="js/main.js?v=2" defer></script>
+  <script src="js/main.js?v=3" defer></script>
 </body>
 </html>
