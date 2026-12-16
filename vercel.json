@@ -1,8 +1,18 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/:ruta*", "has": [{ "type": "host", "value": "brilliaes.com" }], "destination": "https://tuservicioes.com/:ruta*", "permanent": true },
+    { "source": "/:ruta*", "has": [{ "type": "host", "value": "www.brilliaes.com" }], "destination": "https://tuservicioes.com/:ruta*", "permanent": true },
+    { "source": "/:ruta*", "has": [{ "type": "host", "value": "brillia-rouge.vercel.app" }], "destination": "https://tuservicioes.com/:ruta*", "permanent": true },
+    { "source": "/:ruta*", "has": [{ "type": "host", "value": "tuservicio-es.vercel.app" }], "destination": "https://tuservicioes.com/:ruta*", "permanent": true }
+  ],
   "headers": [
     { "source": "/(.*)", "headers": [
+      { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests" },
+      { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains" },
+      { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), hid=(), accelerometer=(), gyroscope=(), magnetometer=(), browsing-topics=()" },
+      { "key": "Cross-Origin-Opener-Policy", "value": "same-origin" },
       { "key": "X-Content-Type-Options", "value": "nosniff" },
       { "key": "X-Frame-Options", "value": "DENY" },
       { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }

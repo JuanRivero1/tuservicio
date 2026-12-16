@@ -1,4 +1,8 @@
 /* ===== TUservicio · estilos ===== */
+/* Fuentes alojadas en la web (sin Google Fonts: no se envía la IP del visitante a terceros).
+   Recortadas a latín con .claude/skills/tuservicio-marca; licencias OFL en assets/fuentes/. */
+@font-face { font-family: "Inter"; src: url("../assets/fuentes/inter.woff2") format("woff2"); font-weight: 400 600; font-display: swap; }
+@font-face { font-family: "Outfit"; src: url("../assets/fuentes/outfit.woff2") format("woff2"); font-weight: 500 800; font-display: swap; }
 :root {
   --fondo: #ffffff;
   --fondo-suave: #f3f8f8;
@@ -55,6 +59,7 @@ small { font-weight: 400; }
 .saltar { position: absolute; left: 1rem; top: -100px; z-index: 100; background: var(--primario-oscuro); color: #fff; padding: .6rem 1rem; border-radius: 8px; }
 .saltar:focus { top: 1rem; }
 svg use { pointer-events: none; }
+.iconos { position: absolute; }
 
 /* ===== Botones ===== */
 .btn {

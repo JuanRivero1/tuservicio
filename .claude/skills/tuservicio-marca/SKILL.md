@@ -22,6 +22,7 @@ Esta skill es la fuente de verdad de la identidad visual y verbal. Sirve para:
 | `scripts/generar_marca.py` | Genera todos los SVG del logo desde la definición del símbolo y la fuente. |
 | `scripts/exportar_png.py` | Exporta los PNG (icono 512, apple-touch-icon, perfil 1024, logos para documentos). |
 | `fuentes/Outfit.ttf` + `OFL.txt` | Fuente del logo (Google Fonts, licencia OFL, redistribuible con su licencia). |
+| `scripts/recortar_fuentes.py` | Genera `assets/fuentes/outfit.woff2` e `inter.woff2`, recortadas a latín y a los pesos usados. La web sirve sus propias fuentes: no enlaces Google Fonts (RGPD) ni otros recursos externos, que además bloquearía la CSP de `vercel.json`. |
 
 Los archivos finales están en el repo, en `assets/marca/` (públicos en la web) más `assets/favicon.svg`, `assets/logo-512.png` y `assets/apple-touch-icon.png`.
 
